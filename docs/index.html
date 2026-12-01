@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color" content="#164e3c">
+
+    <meta name="description"
+          content="Consulta pública de horários do curso de Engenharia de Materiais da UFPel.">
+
+    <title>EngMat UFPel | Consulta de Horários</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>EngMat UFPel</h1>
+    <p>Engenharia de Materiais · CDTec</p>
+    <p>Universidade Federal de Pelotas</p>
+</header>
+
+<main class="inicio">
+
+    <section class="apresentacao">
+        <h2>Sistema de Consulta de Horários</h2>
+
+        <p id="periodo-publicado" role="status">
+            Consultando períodos publicados...
+        </p>
+    </section>
+
+    <div class="menu-principal">
+
+        <article class="cartao-menu">
+
+            <div class="icone-menu">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.6"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <path d="M2 10l10-5 10 5-10 5z"/>
+                    <path d="M6 12v5c4 3 8 3 12 0v-5"/>
+                    <path d="M22 10v6"/>
+                </svg>
+            </div>
+
+            <h2>Estudantes</h2>
+
+            <p>
+                Consulte os horários por semestre,
+                disciplinas optativas e reofertas.
+                Visualize sua grade semanal ou agenda diária.
+            </p>
+
+            <a class="botao-link" href="estudantes.html">
+                Acessar horários
+            </a>
+
+        </article>
+
+        <article class="cartao-menu">
+
+            <div class="icone-menu">
+                <svg viewBox="0 0 24 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.6"
+                     stroke-linecap="round"
+                     stroke-linejoin="round"
+                     aria-hidden="true">
+
+                    <circle cx="9" cy="7" r="3"/>
+                    <path d="M3 21v-3a6 6 0 0 1 12 0v3"/>
+                    <path d="M16 4a3 3 0 0 1 0 6"/>
+                    <path d="M17 14a5 5 0 0 1 4 5v2"/>
+                </svg>
+            </div>
+
+            <h2>Professores</h2>
+
+            <p>
+                Consulte horários individuais,
+                indicadores acadêmicos,
+                oferta e demanda de disciplinas
+                e resumos por professor.
+            </p>
+
+            <a class="botao-link" href="professores.html">
+                Acessar consulta docente
+            </a>
+
+        </article>
+
+    </div>
+
+    <p id="status-publicacao"
+       class="status-publicacao"></p>
+
+</main>
+
+<footer>
+    Universidade Federal de Pelotas<br>
+    Centro de Desenvolvimento Tecnológico<br>
+    Engenharia de Materiais
+</footer>
+
+<script type="module">
+    import { carregarDados } from "./js/motor.js";
+
+    const periodo = document.getElementById(
+        "periodo-publicado"
+    );
+
+    const status = document.getElementById(
+        "status-publicacao"
+    );
+
+    try {
+        const dados = await carregarDados();
+
+        if (dados.periodos.length) {
+            const p = dados.periodos[0];
+
+            periodo.textContent =
+                "Período letivo publicado: " +
+                p.periodo.replace("-", "/");
+
+            const data = new Date(p.publicado_em);
+
+            status.textContent =
+                "Publicado em " +
+                (Number.isNaN(data.getTime())
+                    ? p.publicado_em
+                    : data.toLocaleString("pt-BR"));
+
+        } else {
+            periodo.textContent =
+                "Ainda não há horários publicados.";
+        }
+
+    } catch (erro) {
+        periodo.textContent =
+            "Não foi possível consultar os períodos.";
+
+        console.error(erro);
+    }
+</script>
+
+</body>
+</html>
+

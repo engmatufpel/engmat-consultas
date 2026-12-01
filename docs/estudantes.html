@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color" content="#164e3c">
+
+    <title>Horários dos Estudantes | EngMat UFPel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>EngMat UFPel</h1>
+    <p>Engenharia de Materiais · CDTec</p>
+    <p>Consulta de horários dos estudantes</p>
+
+    <nav class="navegacao">
+        <a href="index.html">Início</a>
+        <a href="professores.html">Professores</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="painel">
+
+        <div class="filtros">
+            <div class="campo">
+                <label for="periodo">Período letivo</label>
+                <select id="periodo"></select>
+            </div>
+
+            <div class="campo">
+                <label for="grupo">Semestre ou grupo</label>
+                <select id="grupo"></select>
+            </div>
+        </div>
+
+        <p id="publicacao" class="secundario"></p>
+
+    </section>
+
+    <p id="mensagem" role="status">
+        Carregando horários...
+    </p>
+
+    <section class="painel" id="painel-grade" hidden>
+
+        <h2 id="titulo-grupo">Grade semanal</h2>
+
+        <p id="total-turmas" class="secundario"></p>
+
+        <div class="acoes">
+            <button id="modo-grade" aria-pressed="true">
+                Grade semanal
+            </button>
+
+            <button id="modo-agenda" aria-pressed="false">
+                Agenda diária
+            </button>
+
+            <button id="imprimir">
+                Imprimir
+            </button>
+        </div>
+
+        <div id="seletor-dia" class="campo" hidden>
+            <label for="dia">Dia da semana</label>
+            <select id="dia"></select>
+        </div>
+
+        <div id="grade" class="tabela-scroll"></div>
+
+    </section>
+
+    <section class="painel" id="painel-disciplinas" hidden>
+
+        <h2>Disciplinas e turmas</h2>
+
+        <div id="disciplinas" class="tabela-scroll"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    Universidade Federal de Pelotas<br>
+    Centro de Desenvolvimento Tecnológico<br>
+    Engenharia de Materiais
+</footer>
+
+<script type="module" src="js/estudantes.js"></script>
+
+</body>
+</html>
+

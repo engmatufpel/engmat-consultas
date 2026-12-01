@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color" content="#164e3c">
+
+    <title>Horários dos Professores | EngMat UFPel</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>EngMat UFPel</h1>
+    <p>Engenharia de Materiais · CDTec</p>
+    <p>Consulta de horários dos professores</p>
+
+    <nav class="navegacao">
+        <a href="index.html">Início</a>
+        <a href="estudantes.html">Estudantes</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="painel">
+        <div class="campo">
+            <label for="periodo">Período letivo</label>
+            <select id="periodo"></select>
+        </div>
+
+        <p id="publicacao" class="secundario"></p>
+    </section>
+
+    <p id="mensagem" role="status">
+        Carregando dados...
+    </p>
+
+    <div id="conteudo" hidden>
+
+        <nav class="abas" aria-label="Consultas dos professores">
+
+            <button data-aba="individual"
+                    aria-selected="true">
+                Consulta individual
+            </button>
+
+            <button data-aba="indicadores"
+                    aria-selected="false">
+                Indicadores gerais
+            </button>
+
+            <button data-aba="ofertas"
+                    aria-selected="false">
+                Oferta e demanda
+            </button>
+
+            <button data-aba="resumo"
+                    aria-selected="false">
+                Resumo dos professores
+            </button>
+
+        </nav>
+
+        <!-- Consulta individual -->
+
+        <section class="painel" id="aba-individual">
+
+            <h2>Consulta individual</h2>
+
+            <div class="campo">
+                <label for="professor">
+                    Selecione o professor
+                </label>
+
+                <select id="professor"></select>
+            </div>
+
+            <h3 id="nome-professor"></h3>
+
+            <div id="resumo-individual"
+                 class="indicadores"></div>
+
+            <h3>Horários de aula</h3>
+
+            <div class="acoes">
+
+                <button id="modo-grade"
+                        aria-pressed="true">
+                    Grade semanal
+                </button>
+
+                <button id="modo-agenda"
+                        aria-pressed="false">
+                    Agenda diária
+                </button>
+
+                <button id="imprimir">
+                    Imprimir
+                </button>
+
+            </div>
+
+            <div id="seletor-dia" class="campo" hidden>
+                <label for="dia">Dia da semana</label>
+                <select id="dia"></select>
+            </div>
+
+            <div id="grade" class="tabela-scroll"></div>
+
+            <h3>Disciplinas e turmas</h3>
+
+            <div id="disciplinas"
+                 class="tabela-scroll"></div>
+
+            <p class="nota">
+                Créditos associados não representam encargos
+                docentes oficiais. Em turmas com mais de um
+                professor, os créditos são associados a cada
+                docente.
+            </p>
+
+        </section>
+
+        <!-- Indicadores gerais -->
+
+        <section class="painel"
+                 id="aba-indicadores" hidden>
+
+            <h2>Indicadores gerais</h2>
+
+            <div id="indicadores-gerais"
+                 class="indicadores"></div>
+
+            <p class="nota">
+                Matrículas previstas representam sugestões
+                administrativas, não matrículas oficiais.
+                Estudantes distintos são contados uma única vez.
+            </p>
+
+        </section>
+
+        <!-- Oferta e demanda -->
+
+        <section class="painel"
+                 id="aba-ofertas" hidden>
+
+            <h2>Oferta e demanda por turma</h2>
+
+            <label for="busca-ofertas">
+                Buscar disciplinas, turmas ou professores
+            </label>
+
+            <input type="search"
+                   id="busca-ofertas"
+                   class="busca"
+                   placeholder="Digite para filtrar...">
+
+            <p id="total-ofertas"
+               class="secundario"></p>
+
+            <div id="tabela-ofertas"
+                 class="tabela-scroll"></div>
+
+            <p class="nota">
+                Os dados representam o planejamento acadêmico
+                publicado e não substituem os registros
+                oficiais de matrícula.
+            </p>
+
+        </section>
+
+        <!-- Resumo dos professores -->
+
+        <section class="painel"
+                 id="aba-resumo" hidden>
+
+            <h2>Resumo dos professores</h2>
+
+            <label for="busca-professores">
+                Buscar professor
+            </label>
+
+            <input type="search"
+                   id="busca-professores"
+                   class="busca"
+                   placeholder="Digite o nome...">
+
+            <p id="total-professores"
+               class="secundario"></p>
+
+            <div id="tabela-professores"
+                 class="tabela-scroll"></div>
+
+            <p class="nota">
+                Créditos associados não representam
+                encargos docentes oficiais.
+            </p>
+
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    Universidade Federal de Pelotas<br>
+    Centro de Desenvolvimento Tecnológico<br>
+    Engenharia de Materiais
+</footer>
+
+<script type="module" src="js/professores.js"></script>
+
+</body>
+</html>
+
