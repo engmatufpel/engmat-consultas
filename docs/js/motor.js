@@ -54,6 +54,17 @@ export async function carregarDados() {
         throw new Error("Formato de dados incompatível.");
     }
 
+    window.dispatchEvent(
+        new CustomEvent("engmat-dados", {
+            detail: {
+                offline:
+                    resposta.headers.get(
+                        "X-EngMat-Offline"
+                    ) === "1"
+            }
+        })
+    );
+
     return dados;
 }
 

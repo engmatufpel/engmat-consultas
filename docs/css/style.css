@@ -486,3 +486,58 @@ footer {
         display: none !important;
     }
 }
+
+
+/* Aviso de consulta offline */
+
+.aviso-offline {
+    background: #fff3cd;
+    color: #856404;
+    border-bottom: 1px solid #e6d28a;
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.aviso-offline[hidden] {
+    display: none;
+}
+
+@media print {
+    .aviso-offline {
+        display: none;
+    }
+}
+
+
+/* Botão de instalação do PWA */
+
+.botao-instalar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 10px 15px;
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #8fcbb0;
+    border-radius: 7px;
+    font: inherit;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.botao-instalar:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.botao-instalar[hidden] {
+    display: none;
+}
+
+@media print {
+    .botao-instalar {
+        display: none;
+    }
+}

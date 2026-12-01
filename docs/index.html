@@ -14,6 +14,13 @@
     <title>EngMat UFPel | Consulta de Horários</title>
 
     <link rel="stylesheet" href="css/style.css">
+
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="icons/favicon.png">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="EngMat">
 </head>
 
 <body>
@@ -22,7 +29,33 @@
     <h1>EngMat UFPel</h1>
     <p>Engenharia de Materiais · CDTec</p>
     <p>Universidade Federal de Pelotas</p>
+
+    <button id="instalar-pwa"
+            class="botao-instalar"
+            type="button" hidden>
+        <svg viewBox="0 0 24 24"
+             width="18" height="18"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+            <path d="M12 3v12"/>
+            <path d="m7 10 5 5 5-5"/>
+            <path d="M4 16v4h16v-4"/>
+        </svg>
+        Instalar EngMat UFPel
+    </button>
 </header>
+
+<div id="aviso-offline" class="aviso-offline"
+     role="status" hidden>
+    <strong>Consulta offline.</strong>
+    Você está visualizando os últimos horários
+    armazenados. Verifique a data de publicação.
+</div>
+
 
 <main class="inicio">
 
@@ -155,6 +188,7 @@
     }
 </script>
 
+<script src="js/pwa.js"></script>
 </body>
 </html>
 
