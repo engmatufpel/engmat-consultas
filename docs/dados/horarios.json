@@ -5,7 +5,7 @@
   "periodos": [
     {
       "periodo": "2027-1",
-      "publicado_em": "2026-12-01T15:04:32+00:00",
+      "publicado_em": "2026-12-01T15:09:20+00:00",
       "horarios": [
         {
           "semestre": "5",
@@ -126,10 +126,10 @@
           "departamento": "CDTec",
           "creditos": "4",
           "ppc": "PPC-2020",
-          "horario 1": "321",
-          "horario 2": "322",
-          "horario 3": "323",
-          "horario 4": "324",
+          "horario 1": "421",
+          "horario 2": "422",
+          "horario 3": "423",
+          "horario 4": "424",
           "horario 5": "",
           "horario 6": "",
           "sala 1": "A definir",
