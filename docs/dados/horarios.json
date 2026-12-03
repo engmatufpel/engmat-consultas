@@ -5,7 +5,7 @@
   "periodos": [
     {
       "periodo": "2027-1",
-      "publicado_em": "2026-12-03T18:20:26+00:00",
+      "publicado_em": "2026-12-03T18:39:54+00:00",
       "horarios": [
         {
           "semestre": "5",
@@ -194,7 +194,7 @@
           "ppc": "PPC-2020",
           "horario 1": "321",
           "horario 2": "322",
-          "horario 3": "323",
+          "horario 3": "",
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
@@ -1141,7 +1141,7 @@
           "Previstos": 2,
           "Confirmados": 0,
           "Ocupação (%)": 10.0,
-          "Horários definidos": 3,
+          "Horários definidos": 2,
           "Sala definida": false
         },
         {
