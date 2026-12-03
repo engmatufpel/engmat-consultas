@@ -5,7 +5,7 @@
   "periodos": [
     {
       "periodo": "2027-1",
-      "publicado_em": "2026-12-03T18:39:54+00:00",
+      "publicado_em": "2026-12-03T22:31:33+00:00",
       "horarios": [
         {
           "semestre": "5",
@@ -986,7 +986,7 @@
           "ppc": "PPC-2025",
           "horario 1": "313",
           "horario 2": "314",
-          "horario 3": "",
+          "horario 3": "315",
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
@@ -1006,7 +1006,20 @@
         "Vagas informadas": 786,
         "Turmas sem professor": 0,
         "Turmas sem horário": 0,
-        "Turmas com demanda acima das vagas": 1
+        "Turmas com demanda acima das vagas": 1,
+        "Versão encargos": 1,
+        "Professores definidos": 12,
+        "Atribuições provisórias": 4,
+        "Créditos docentes totais": 159.0,
+        "Créditos docentes definidos": 75.0,
+        "Créditos docentes provisórios": 84.0,
+        "Horários compartilhados": 4,
+        "Avisos de encargos": 0,
+        "Créditos docentes T": 129.0,
+        "Créditos docentes P": 30.0,
+        "Créditos docentes E": 0.0,
+        "Créditos docentes EAD": 0.0,
+        "Créditos docentes EXT": 0.0
       },
       "oferta_demanda": [
         {
@@ -1681,7 +1694,7 @@
           "Previstos": 0,
           "Confirmados": 0,
           "Ocupação (%)": 0.0,
-          "Horários definidos": 2,
+          "Horários definidos": 3,
           "Sala definida": false
         }
       ],
@@ -1692,7 +1705,59 @@
           "Disciplinas": 3,
           "Créditos associados": 10.0,
           "Matrículas previstas": 9,
-          "Estudantes distintos": 9
+          "Estudantes distintos": 9,
+          "Tipo": "Docente",
+          "T": 7.0,
+          "P": 3.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 10.0,
+          "Vagas informadas": 70,
+          "Detalhamento": [
+            {
+              "Professor": "Alice Osório",
+              "Código": "22000370",
+              "Disciplina": "Materiais Metálicos I",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 3.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Alice Osório",
+              "Código": "22000372",
+              "Disciplina": "Ensaios Mecânicos e Ensaios Não Destrutivos",
+              "Turma": "M1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 2.0,
+              "T": 1.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            },
+            {
+              "Professor": "Alice Osório",
+              "Código": "22000385",
+              "Disciplina": "Processamento de Materiais Metálicos",
+              "Turma": "M1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 4.0,
+              "T": 3.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            }
+          ]
         },
         {
           "Professor": "Amanda Oliveira",
@@ -1700,7 +1765,77 @@
           "Disciplinas": 2,
           "Créditos associados": 7.0,
           "Matrículas previstas": 9,
-          "Estudantes distintos": 9
+          "Estudantes distintos": 9,
+          "Tipo": "Docente",
+          "T": 5.0,
+          "P": 2.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 7.0,
+          "Vagas informadas": 50,
+          "Detalhamento": [
+            {
+              "Professor": "Amanda Oliveira",
+              "Código": "22000369",
+              "Disciplina": "Materiais Poliméricos I",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 2.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Amanda Oliveira",
+              "Código": "22000383",
+              "Disciplina": "Processamento de Materiais Poliméricos",
+              "Turma": "M1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 4.0,
+              "T": 3.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            }
+          ]
+        },
+        {
+          "Professor": "André Missio",
+          "Turmas": 1,
+          "Disciplinas": 1,
+          "Créditos associados": 3.0,
+          "Matrículas previstas": 9,
+          "Estudantes distintos": 9,
+          "Tipo": "Docente",
+          "T": 1.0,
+          "P": 1.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 2.0,
+          "Vagas informadas": 30,
+          "Detalhamento": [
+            {
+              "Professor": "André Missio",
+              "Código": "22000587",
+              "Disciplina": "Introdução a Engenharia de Materiais",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 1.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            }
+          ]
         },
         {
           "Professor": "Clause Piana",
@@ -1708,7 +1843,31 @@
           "Disciplinas": 1,
           "Créditos associados": 4.0,
           "Matrículas previstas": 9,
-          "Estudantes distintos": 9
+          "Estudantes distintos": 9,
+          "Tipo": "Docente",
+          "T": 4.0,
+          "P": 0.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 4.0,
+          "Vagas informadas": 12,
+          "Detalhamento": [
+            {
+              "Professor": "Clause Piana",
+              "Código": "22000514",
+              "Disciplina": "Estatística Básica",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            }
+          ]
         },
         {
           "Professor": "Computação",
@@ -1716,7 +1875,45 @@
           "Disciplinas": 1,
           "Créditos associados": 8.0,
           "Matrículas previstas": 14,
-          "Estudantes distintos": 12
+          "Estudantes distintos": 12,
+          "Tipo": "Atribuição provisória",
+          "T": 2.0,
+          "P": 4.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 6.0,
+          "Vagas informadas": 30,
+          "Detalhamento": [
+            {
+              "Professor": "Computação",
+              "Código": "22000294",
+              "Disciplina": "Algoritmos e Programação",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 1.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Computação",
+              "Código": "22000294",
+              "Disciplina": "Algoritmos e Programação",
+              "Turma": "M2",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 1.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            }
+          ]
         },
         {
           "Professor": "Cristiane Krause",
@@ -1724,7 +1921,87 @@
           "Disciplinas": 4,
           "Créditos associados": 16.0,
           "Matrículas previstas": 29,
-          "Estudantes distintos": 27
+          "Estudantes distintos": 27,
+          "Tipo": "Docente",
+          "T": 7.0,
+          "P": 7.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 14.0,
+          "Vagas informadas": 100,
+          "Detalhamento": [
+            {
+              "Professor": "Cristiane Krause",
+              "Código": "22000328",
+              "Disciplina": "Química Aplicada à Engenharia I",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 1.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Cristiane Krause",
+              "Código": "22000328",
+              "Disciplina": "Química Aplicada à Engenharia I",
+              "Turma": "M2",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 1.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Cristiane Krause",
+              "Código": "22000382",
+              "Disciplina": "Engenharia de Superfície",
+              "Turma": "M1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 3.0,
+              "T": 2.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Cristiane Krause",
+              "Código": "22000387",
+              "Disciplina": "Análises Termo-Físicas",
+              "Turma": "M1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 2.0,
+              "T": 1.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            },
+            {
+              "Professor": "Cristiane Krause",
+              "Código": "22000590",
+              "Disciplina": "Química Orgânica Aplicada à Engenharia",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 2.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            }
+          ]
         },
         {
           "Professor": "Cristiane Raubach",
@@ -1732,7 +2009,45 @@
           "Disciplinas": 2,
           "Créditos associados": 6.0,
           "Matrículas previstas": 13,
-          "Estudantes distintos": 13
+          "Estudantes distintos": 13,
+          "Tipo": "Docente",
+          "T": 4.0,
+          "P": 2.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 6.0,
+          "Vagas informadas": 60,
+          "Detalhamento": [
+            {
+              "Professor": "Cristiane Raubach",
+              "Código": "22000367",
+              "Disciplina": "Termodinâmica II",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 2.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Cristiane Raubach",
+              "Código": "22000591",
+              "Disciplina": "Termodinâmica I",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 2.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            }
+          ]
         },
         {
           "Professor": "Deéfi",
@@ -1740,7 +2055,129 @@
           "Disciplinas": 5,
           "Créditos associados": 28.0,
           "Matrículas previstas": 40,
-          "Estudantes distintos": 32
+          "Estudantes distintos": 32,
+          "Tipo": "Atribuição provisória",
+          "T": 24.0,
+          "P": 4.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 28.0,
+          "Vagas informadas": 57,
+          "Detalhamento": [
+            {
+              "Professor": "Deéfi",
+              "Código": "11090004",
+              "Disciplina": "Física Experimental III",
+              "Turma": "P1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 2.0,
+              "T": 0.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            },
+            {
+              "Professor": "Deéfi",
+              "Código": "11090032",
+              "Disciplina": "Física Básica I",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deéfi",
+              "Código": "11090032",
+              "Disciplina": "Física Básica I",
+              "Turma": "T2",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deéfi",
+              "Código": "11090033",
+              "Disciplina": "Física Básica II",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deéfi",
+              "Código": "11090033",
+              "Disciplina": "Física Básica II",
+              "Turma": "T2",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deéfi",
+              "Código": "11090034",
+              "Disciplina": "Física Básica III",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deéfi",
+              "Código": "11090034",
+              "Disciplina": "Física Básica III",
+              "Turma": "T2",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deéfi",
+              "Código": "11090036",
+              "Disciplina": "Física Básica Experimental I",
+              "Turma": "P1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 2.0,
+              "T": 0.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            }
+          ]
         },
         {
           "Professor": "Deêmiê",
@@ -1748,7 +2185,129 @@
           "Disciplinas": 4,
           "Créditos associados": 40.0,
           "Matrículas previstas": 53,
-          "Estudantes distintos": 40
+          "Estudantes distintos": 40,
+          "Tipo": "Atribuição provisória",
+          "T": 40.0,
+          "P": 0.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 40.0,
+          "Vagas informadas": 77,
+          "Detalhamento": [
+            {
+              "Professor": "Deêmiê",
+              "Código": "11100058",
+              "Disciplina": "Cálculo 1",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deêmiê",
+              "Código": "11100058",
+              "Disciplina": "Cálculo 1",
+              "Turma": "T2",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deêmiê",
+              "Código": "11100059",
+              "Disciplina": "Cálculo 2",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deêmiê",
+              "Código": "11100059",
+              "Disciplina": "Cálculo 2",
+              "Turma": "T2",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Deêmiê",
+              "Código": "11100060",
+              "Disciplina": "Cálculo 3",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 6.0,
+              "T": 6.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 6.0
+            },
+            {
+              "Professor": "Deêmiê",
+              "Código": "11100060",
+              "Disciplina": "Cálculo 3",
+              "Turma": "T3",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 6.0,
+              "T": 6.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 6.0
+            },
+            {
+              "Professor": "Deêmiê",
+              "Código": "11100110",
+              "Disciplina": "Álgebra Linear e Geometria Analítica",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 6.0,
+              "T": 6.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 6.0
+            },
+            {
+              "Professor": "Deêmiê",
+              "Código": "11100110",
+              "Disciplina": "Álgebra Linear e Geometria Analítica",
+              "Turma": "T2",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 6.0,
+              "T": 6.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 6.0
+            }
+          ]
         },
         {
           "Professor": "Fabiula Sousa",
@@ -1756,7 +2315,45 @@
           "Disciplinas": 2,
           "Créditos associados": 6.0,
           "Matrículas previstas": 16,
-          "Estudantes distintos": 16
+          "Estudantes distintos": 16,
+          "Tipo": "Docente",
+          "T": 6.0,
+          "P": 0.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 6.0,
+          "Vagas informadas": 60,
+          "Detalhamento": [
+            {
+              "Professor": "Fabiula Sousa",
+              "Código": "22000362",
+              "Disciplina": "Ecologia e Impacto Ambiental",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 3.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Fabiula Sousa",
+              "Código": "23000002",
+              "Disciplina": "Elastômeros",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 3.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            }
+          ]
         },
         {
           "Professor": "Fernando Machado",
@@ -1764,7 +2361,31 @@
           "Disciplinas": 1,
           "Créditos associados": 4.0,
           "Matrículas previstas": 3,
-          "Estudantes distintos": 3
+          "Estudantes distintos": 3,
+          "Tipo": "Docente",
+          "T": 4.0,
+          "P": 0.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 4.0,
+          "Vagas informadas": 20,
+          "Detalhamento": [
+            {
+              "Professor": "Fernando Machado",
+              "Código": "22000386",
+              "Disciplina": "Materiais Nanoestruturados",
+              "Turma": "T1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 4.0,
+              "T": 4.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            }
+          ]
         },
         {
           "Professor": "Hídrica",
@@ -1772,15 +2393,91 @@
           "Disciplinas": 3,
           "Créditos associados": 10.0,
           "Matrículas previstas": 20,
-          "Estudantes distintos": 18
+          "Estudantes distintos": 18,
+          "Tipo": "Atribuição provisória",
+          "T": 6.0,
+          "P": 4.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 10.0,
+          "Vagas informadas": 40,
+          "Detalhamento": [
+            {
+              "Professor": "Hídrica",
+              "Código": "22000117",
+              "Disciplina": "Mecânica dos Fluídos",
+              "Turma": "M1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 4.0,
+              "T": 2.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            },
+            {
+              "Professor": "Hídrica",
+              "Código": "22000376",
+              "Disciplina": "Ergonomia e Segurança do Trabalho",
+              "Turma": "T1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 2.0,
+              "T": 2.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            },
+            {
+              "Professor": "Hídrica",
+              "Código": "22000506",
+              "Disciplina": "Desenho Técnico",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 4.0,
+              "T": 2.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            }
+          ]
         },
         {
-          "Professor": "Neftali Carreño / André Missio",
+          "Professor": "Neftali Carreño",
           "Turmas": 1,
           "Disciplinas": 1,
           "Créditos associados": 3.0,
           "Matrículas previstas": 9,
-          "Estudantes distintos": 9
+          "Estudantes distintos": 9,
+          "Tipo": "Docente",
+          "T": 1.0,
+          "P": 1.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 2.0,
+          "Vagas informadas": 30,
+          "Detalhamento": [
+            {
+              "Professor": "Neftali Carreño",
+              "Código": "22000587",
+              "Disciplina": "Introdução a Engenharia de Materiais",
+              "Turma": "M1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 1.0,
+              "P": 1.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            }
+          ]
         },
         {
           "Professor": "Rubens Camaratta",
@@ -1788,7 +2485,31 @@
           "Disciplinas": 1,
           "Créditos associados": 3.0,
           "Matrículas previstas": 7,
-          "Estudantes distintos": 7
+          "Estudantes distintos": 7,
+          "Tipo": "Docente",
+          "T": 3.0,
+          "P": 0.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 3.0,
+          "Vagas informadas": 30,
+          "Detalhamento": [
+            {
+              "Professor": "Rubens Camaratta",
+              "Código": "22000588",
+              "Disciplina": "Pré-Cálculo",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 3.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            }
+          ]
         },
         {
           "Professor": "Sergio Cava",
@@ -1796,7 +2517,59 @@
           "Disciplinas": 3,
           "Créditos associados": 10.0,
           "Matrículas previstas": 15,
-          "Estudantes distintos": 15
+          "Estudantes distintos": 15,
+          "Tipo": "Docente",
+          "T": 8.0,
+          "P": 2.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 10.0,
+          "Vagas informadas": 80,
+          "Detalhamento": [
+            {
+              "Professor": "Sergio Cava",
+              "Código": "22000363",
+              "Disciplina": "Ciência dos Materiais I",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 3.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Sergio Cava",
+              "Código": "22000368",
+              "Disciplina": "Materiais Cerâmicos I",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 3.0,
+              "T": 3.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Sergio Cava",
+              "Código": "22000384",
+              "Disciplina": "Processamento de Materiais Cerâmicos",
+              "Turma": "M1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 4.0,
+              "T": 2.0,
+              "P": 2.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 4.0
+            }
+          ]
         },
         {
           "Professor": "Tiago Volkmer",
@@ -1804,7 +2577,59 @@
           "Disciplinas": 3,
           "Créditos associados": 7.0,
           "Matrículas previstas": 7,
-          "Estudantes distintos": 7
+          "Estudantes distintos": 7,
+          "Tipo": "Docente",
+          "T": 7.0,
+          "P": 0.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 7.0,
+          "Vagas informadas": 70,
+          "Detalhamento": [
+            {
+              "Professor": "Tiago Volkmer",
+              "Código": "22000399",
+              "Disciplina": "Biomateriais II",
+              "Turma": "T1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 3.0,
+              "T": 3.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 3.0
+            },
+            {
+              "Professor": "Tiago Volkmer",
+              "Código": "22000401",
+              "Disciplina": "Fundamentos da Engenharia Têxtil",
+              "Turma": "T1",
+              "PPC": "PPC-2020",
+              "Créditos curriculares": 2.0,
+              "T": 2.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            },
+            {
+              "Professor": "Tiago Volkmer",
+              "Código": "22000589",
+              "Disciplina": "Sociedade dos Materiais",
+              "Turma": "T1",
+              "PPC": "PPC-2025",
+              "Créditos curriculares": 2.0,
+              "T": 2.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            }
+          ]
         }
       ]
     }
