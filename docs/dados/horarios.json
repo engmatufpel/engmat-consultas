@@ -5,7 +5,7 @@
   "periodos": [
     {
       "periodo": "2027-1",
-      "publicado_em": "2026-12-03T13:44:27+00:00",
+      "publicado_em": "2026-12-03T18:20:26+00:00",
       "horarios": [
         {
           "semestre": "5",
@@ -870,7 +870,7 @@
           "codigo": "22000587",
           "disciplina": "Introdução a Engenharia de Materiais",
           "turma": "M1",
-          "professor": "Neftali Carreño",
+          "professor": "Neftali Carreño / André Missio",
           "departamento": "CDTec",
           "creditos": "3",
           "ppc": "PPC-2025",
@@ -1003,7 +1003,7 @@
         "Disciplinas distintas": 36,
         "Estudantes com sugestões": 49,
         "Matrículas previstas": 253,
-        "Vagas informadas": 804,
+        "Vagas informadas": 786,
         "Turmas sem professor": 0,
         "Turmas sem horário": 0,
         "Turmas com demanda acima das vagas": 1
@@ -1587,10 +1587,10 @@
           "PPC": "PPC-2025",
           "Professor": "Clause Piana",
           "Créditos": 4.0,
-          "Vagas": 30,
+          "Vagas": 12,
           "Previstos": 9,
           "Confirmados": 0,
-          "Ocupação (%)": 30.0,
+          "Ocupação (%)": 75.0,
           "Horários definidos": 4,
           "Sala definida": false
         },
@@ -1600,7 +1600,7 @@
           "Turma": "M1",
           "Semestre": "1",
           "PPC": "PPC-2025",
-          "Professor": "Neftali Carreño",
+          "Professor": "Neftali Carreño / André Missio",
           "Créditos": 3.0,
           "Vagas": 30,
           "Previstos": 9,
@@ -1775,7 +1775,7 @@
           "Estudantes distintos": 18
         },
         {
-          "Professor": "Neftali Carreño",
+          "Professor": "Neftali Carreño / André Missio",
           "Turmas": 1,
           "Disciplinas": 1,
           "Créditos associados": 3.0,
