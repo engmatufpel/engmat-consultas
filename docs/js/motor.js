@@ -155,12 +155,29 @@ export function selecionarGrupo(horarios, periodo, grupo) {
 
 // Consulta dos professores
 
+export function normalizarProfessor(valor) {
+    return String(valor ?? "")
+        .trim()
+        .replace(/\s+/g, " ")
+        .toLocaleLowerCase("pt-BR");
+}
+
+export function separarProfessores(valor) {
+    return [...new Set(
+        String(valor ?? "")
+            .split(/[,/]/)
+            .map(normalizarProfessor)
+            .filter(nome =>
+                !["", "nan", "none", "a definir"].includes(nome)
+            )
+    )];
+}
+
 export function selecionarProfessor(horarios, professor) {
+    const nome = normalizarProfessor(professor);
+
     const selecionados = horarios.filter(h =>
-        String(h.professor ?? "")
-            .split(",")
-            .map(nome => nome.trim())
-            .includes(professor)
+        separarProfessores(h.professor).includes(nome)
     );
 
     return removerDuplicidades(selecionados);

@@ -67,6 +67,88 @@ CAMPOS_PROFESSORES = [
 ]
 
 
+
+# Campos adicionais dos encargos docentes.
+
+CAMPOS_INDICADORES = tuple(CAMPOS_INDICADORES) + (
+    "Versão encargos",
+    "Professores definidos",
+    "Atribuições provisórias",
+    "Créditos docentes totais",
+    "Créditos docentes definidos",
+    "Créditos docentes provisórios",
+    "Horários compartilhados",
+    "Avisos de encargos",
+    "Créditos docentes T",
+    "Créditos docentes P",
+    "Créditos docentes E",
+    "Créditos docentes EAD",
+    "Créditos docentes EXT",
+)
+
+CAMPOS_PROFESSORES = tuple(CAMPOS_PROFESSORES) + (
+    "Tipo",
+    "T",
+    "P",
+    "E",
+    "EAD",
+    "EXT",
+    "Créditos docentes",
+    "Vagas informadas",
+    "Detalhamento",
+)
+
+CAMPOS_DETALHAMENTO = (
+    "Professor",
+    "Código",
+    "Disciplina",
+    "Turma",
+    "PPC",
+    "Créditos curriculares",
+    "T",
+    "P",
+    "E",
+    "EAD",
+    "EXT",
+    "Créditos docentes",
+)
+
+
+def filtrar_detalhamento(valor):
+
+    if not isinstance(valor, list):
+        raise ValueError("Detalhamento deve ser uma lista.")
+
+    resultado = []
+
+    for item in valor:
+
+        if not isinstance(item, dict):
+            raise ValueError("Detalhamento inválido.")
+
+        registro = {}
+
+        for campo in CAMPOS_DETALHAMENTO:
+
+            if campo not in item:
+                continue
+
+            dado = item[campo]
+
+            if not isinstance(
+                dado, (str, int, float, bool, type(None))
+            ):
+                raise ValueError(
+                    f"Campo inválido no detalhamento: {campo}"
+                )
+
+            registro[campo] = dado
+
+        resultado.append(registro)
+
+    return resultado
+
+
 def filtrar_dados(texto, campos):
     """Decodifica o JSON e mantém somente campos autorizados."""
 
@@ -82,6 +164,13 @@ def filtrar_dados(texto, campos):
             continue
 
         valor = dados[campo]
+
+        if (
+            campo == "Detalhamento"
+            and campos is CAMPOS_PROFESSORES
+        ):
+            resultado[campo] = filtrar_detalhamento(valor)
+            continue
 
         if not isinstance(valor, (str, int, float, bool, type(None))):
             raise ValueError(

@@ -1,7 +1,7 @@
 // Service Worker — EngMat UFPel
 
 const PREFIXO = "engmat-ufpel-";
-const CACHE = PREFIXO + "v2";
+const CACHE = PREFIXO + "v4";
 
 const ARQUIVOS = [
     "./",

@@ -541,3 +541,60 @@ footer {
         display: none;
     }
 }
+
+/* Encargos docentes */
+
+.aviso-encargos {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 3px solid #286749;
+    background: rgba(40, 103, 73, 0.07);
+    border-radius: 4px;
+}
+
+.aviso-encargos:empty {
+    display: none;
+}
+
+.filtro-encargos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 1rem 0;
+}
+
+.filtro-encargos select {
+    max-width: 100%;
+}
+
+
+/* Encargos docentes */
+
+.aviso-encargos {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 3px solid #286749;
+    background: rgba(40, 103, 73, 0.07);
+    border-radius: 4px;
+}
+
+.aviso-encargos:empty {
+    display: none;
+}
+
+.filtro-encargos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 1rem 0;
+}
+
+.filtro-encargos select {
+    max-width: 100%;
+}

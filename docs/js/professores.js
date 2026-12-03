@@ -3,6 +3,7 @@ import {
     DIAS,
     carregarDados,
     selecionarProfessor,
+    separarProfessores,
     gerarGrade
 } from "./motor.js";
 
@@ -66,6 +67,120 @@ const CAMPOS_PROFESSORES = [
 ];
 
 
+
+const CATEGORIAS = ["T", "P", "E", "EAD", "EXT"];
+
+const CAMPOS_ENCARGOS_INDIVIDUAIS = [
+    "Disciplinas",
+    "Turmas",
+    "Créditos docentes",
+    "T",
+    "P",
+    "E",
+    "EAD",
+    "EXT",
+    "Matrículas previstas",
+    "Estudantes distintos"
+];
+
+const CAMPOS_ENCARGOS_PROFESSORES = [
+    "Professor",
+    "Tipo",
+    "Turmas",
+    "Disciplinas",
+    "T",
+    "P",
+    "E",
+    "EAD",
+    "EXT",
+    "Créditos docentes",
+    "Matrículas previstas",
+    "Estudantes distintos"
+];
+
+const CAMPOS_ENCARGOS_GERAIS = [
+    "Professores definidos",
+    "Atribuições provisórias",
+    "Créditos docentes totais",
+    "Créditos docentes definidos",
+    "Créditos docentes provisórios",
+    "Horários compartilhados",
+    "Avisos de encargos"
+];
+
+function temEncargos(periodo) {
+    return periodo.indicadores["Versão encargos"] === 1;
+}
+
+function agruparDetalhamento(detalhes) {
+    const grupos = new Map();
+
+    for (const item of detalhes) {
+        const chave = item["Código"];
+
+        if (!grupos.has(chave)) {
+            grupos.set(chave, {
+                "Código": item["Código"],
+                "Disciplina": item["Disciplina"],
+                turmas: new Set(),
+                "T": 0,
+                "P": 0,
+                "E": 0,
+                "EAD": 0,
+                "EXT": 0,
+                "Créditos docentes": 0
+            });
+        }
+
+        const grupo = grupos.get(chave);
+
+        grupo.turmas.add(item["Turma"]);
+
+        for (const k of CATEGORIAS) {
+            grupo[k] += Number(item[k] ?? 0);
+        }
+
+        grupo["Créditos docentes"] += Number(
+            item["Créditos docentes"] ?? 0
+        );
+    }
+
+    return [...grupos.values()]
+        .map(g => {
+            const { turmas, ...resto } = g;
+
+            return {
+                ...resto,
+                "Turma": [...turmas].sort().join("/")
+            };
+        })
+        .sort((a, b) =>
+            a.Disciplina.localeCompare(
+                b.Disciplina, "pt-BR"
+            )
+        );
+}
+
+function formatarCreditos(valor) {
+    return Number(valor).toLocaleString("pt-BR", {
+        maximumFractionDigits: 2
+    });
+}
+
+function formatarEncargos(registro) {
+    const resultado = { ...registro };
+
+    for (const k of [
+        ...CATEGORIAS, "Créditos docentes"
+    ]) {
+        if (typeof resultado[k] === "number") {
+            resultado[k] = formatarCreditos(resultado[k]);
+        }
+    }
+
+    return resultado;
+}
+
 // Navegação
 
 function selecionarAba(nome) {
@@ -116,7 +231,9 @@ function atualizarPeriodo() {
         $("professor"),
         p.resumo_professores.map(r => [
             r.Professor,
-            r.Professor
+            r.Tipo === "Atribuição provisória"
+                ? `${r.Professor} (a definir)`
+                : r.Professor
         ])
     );
 
@@ -157,6 +274,7 @@ function atualizarProfessor() {
 
         $("resumo-individual").replaceChildren();
         $("disciplinas").replaceChildren();
+        $("aviso-encargos").textContent = "";
 
         gradeAtual = [];
         atualizarGrade();
@@ -168,8 +286,12 @@ function atualizarProfessor() {
 
     renderizarIndicadores(
         $("resumo-individual"),
-        resumo,
-        CAMPOS_INDIVIDUAIS
+        temEncargos(p)
+            ? formatarEncargos(resumo)
+            : resumo,
+        temEncargos(p)
+            ? CAMPOS_ENCARGOS_INDIVIDUAIS
+            : CAMPOS_INDIVIDUAIS
     );
 
     const turmas = selecionarProfessor(
@@ -181,12 +303,66 @@ function atualizarProfessor() {
 
     atualizarGrade();
 
-    renderizarTabela(
-        $("disciplinas"),
-        turmas,
-        ["codigo", "disciplina", "turma", "creditos"],
-        ["Código", "Disciplina", "Turma", "Créditos"]
-    );
+    if (
+        temEncargos(p) &&
+        Array.isArray(resumo.Detalhamento)
+    ) {
+        const detalhes = agruparDetalhamento(
+            resumo.Detalhamento
+        );
+
+        renderizarTabela(
+            $("disciplinas"),
+            detalhes.map(formatarEncargos),
+            [
+                "Código",
+                "Disciplina",
+                "Turma",
+                ...CATEGORIAS,
+                "Créditos docentes"
+            ]
+        );
+    } else {
+        renderizarTabela(
+            $("disciplinas"),
+            turmas,
+            ["codigo", "disciplina", "turma", "creditos"],
+            ["Código", "Disciplina", "Turma", "Créditos"]
+        );
+    }
+
+    const avisos = [];
+
+    if (resumo.Tipo === "Atribuição provisória") {
+        avisos.push(
+            "Atribuição provisória: os horários e créditos " +
+            "podem corresponder a mais de um professor."
+        );
+    }
+
+    if (turmas.some(t =>
+        separarProfessores(t.professor).length > 1
+    )) {
+        avisos.push(
+            "Há disciplinas com docência compartilhada. " +
+            "A grade apresenta todos os horários da turma, " +
+            "sem individualizar a presença de cada docente."
+        );
+    }
+
+    if (temEncargos(p)) {
+        avisos.push(
+            "Encargos docentes previstos no planejamento. " +
+            "Não correspondem necessariamente aos encargos oficiais."
+        );
+    } else {
+        avisos.push(
+            "Publicação anterior ao novo cálculo de encargos."
+        );
+    }
+
+    $("aviso-encargos").textContent = avisos.join(" ");
+
 }
 
 function atualizarGrade() {
@@ -229,7 +405,9 @@ function atualizarIndicadores() {
     renderizarIndicadores(
         $("indicadores-gerais"),
         p.indicadores,
-        CAMPOS_INDICADORES
+        temEncargos(p)
+            ? [...CAMPOS_INDICADORES, ...CAMPOS_ENCARGOS_GERAIS]
+            : CAMPOS_INDICADORES
     );
 }
 
@@ -278,23 +456,52 @@ function atualizarResumo() {
         $("busca-professores").value
     );
 
-    const registros = p.resumo_professores.filter(
-        r => normalizar(r.Professor).includes(busca)
+    const tipo = $("filtro-tipo-professor").value;
+
+    $("filtro-tipo-professor").disabled = !temEncargos(p);
+
+    const registros = p.resumo_professores.filter(r =>
+        normalizar(r.Professor).includes(busca) &&
+        (
+            !temEncargos(p) ||
+            tipo === "todos" ||
+            r.Tipo === tipo
+        )
     );
 
     $("total-professores").textContent =
         `${registros.length} de ` +
         `${p.resumo_professores.length} registros`;
 
+    if (temEncargos(p)) {
+        const total = registros.reduce(
+            (soma, r) =>
+                soma + Number(r["Créditos docentes"] ?? 0),
+            0
+        );
+
+        $("total-professores").textContent +=
+            ` · ${formatarCreditos(total)} créditos docentes`;
+    }
+
     renderizarTabela(
         $("tabela-professores"),
-        registros,
-        CAMPOS_PROFESSORES
+        temEncargos(p)
+            ? registros.map(formatarEncargos)
+            : registros,
+        temEncargos(p)
+            ? CAMPOS_ENCARGOS_PROFESSORES
+            : CAMPOS_PROFESSORES
     );
 }
 
 
 // Eventos
+
+$("filtro-tipo-professor").addEventListener(
+    "change", atualizarResumo
+);
+
 
 $("periodo").addEventListener(
     "change", atualizarPeriodo

@@ -148,7 +148,12 @@
 
             <h3>Disciplinas e turmas</h3>
 
-            <div id="disciplinas"
+
+<p id="aviso-encargos"
+   class="aviso-encargos"
+   aria-live="polite"></p>
+
+<div id="disciplinas"
                  class="tabela-scroll"></div>
 
             <p class="nota">
@@ -224,7 +229,22 @@
                    class="busca"
                    placeholder="Digite o nome...">
 
-            <p id="total-professores"
+
+<div class="filtro-encargos">
+    <label for="filtro-tipo-professor">
+        Tipo de atribuição
+    </label>
+
+    <select id="filtro-tipo-professor">
+        <option value="todos">Todos</option>
+        <option value="Docente">Professores definidos</option>
+        <option value="Atribuição provisória">
+            Atribuições provisórias
+        </option>
+    </select>
+</div>
+
+<p id="total-professores"
                class="secundario"></p>
 
             <div id="tabela-professores"
@@ -252,4 +272,3 @@
 <script src="js/pwa.js"></script>
 </body>
 </html>
-
