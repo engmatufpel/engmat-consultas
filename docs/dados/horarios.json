@@ -5,7 +5,7 @@
   "periodos": [
     {
       "periodo": "2027-1",
-      "publicado_em": "2026-12-01T15:09:20+00:00",
+      "publicado_em": "2026-12-03T11:55:36+00:00",
       "horarios": [
         {
           "semestre": "5",
@@ -280,10 +280,10 @@
           "departamento": "DF/IFM",
           "creditos": "4",
           "ppc": "PPC-2025",
-          "horario 1": "313",
-          "horario 2": "314",
-          "horario 3": "513",
-          "horario 4": "514",
+          "horario 1": "311",
+          "horario 2": "312",
+          "horario 3": "511",
+          "horario 4": "512",
           "horario 5": "",
           "horario 6": "",
           "sala 1": "A definir",
@@ -297,15 +297,15 @@
           "semestre": "3",
           "codigo": "11090033",
           "disciplina": "Física Básica II",
-          "turma": "T4",
+          "turma": "T2",
           "professor": "Deéfi",
           "departamento": "DF/IFM",
           "creditos": "4",
           "ppc": "PPC-2025",
-          "horario 1": "311",
-          "horario 2": "312",
-          "horario 3": "511",
-          "horario 4": "512",
+          "horario 1": "313",
+          "horario 2": "314",
+          "horario 3": "513",
+          "horario 4": "514",
           "horario 5": "",
           "horario 6": "",
           "sala 1": "A definir",
@@ -572,8 +572,8 @@
           "horario 4": "412",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
+          "sala 1": "254",
+          "sala 2": "254",
           "sala 3": "A definir",
           "sala 4": "A definir",
           "sala 5": "A definir",
@@ -594,8 +594,8 @@
           "horario 4": "414",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
+          "sala 1": "254",
+          "sala 2": "254",
           "sala 3": "A definir",
           "sala 4": "A definir",
           "sala 5": "A definir",
@@ -616,12 +616,12 @@
           "horario 4": "414",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "Lab Ensino",
+          "sala 4": "Lab Ensino",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "1",
@@ -638,12 +638,12 @@
           "horario 4": "412",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "Lab Ensino",
+          "sala 4": "Lab Ensino",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "3",
@@ -660,12 +660,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "345",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "3",
@@ -682,12 +682,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "345",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "5",
@@ -836,12 +836,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "345",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "1",
@@ -858,12 +858,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "345",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "1",
@@ -880,12 +880,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "3",
@@ -902,12 +902,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "347",
+          "sala 2": "347",
+          "sala 3": "347",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "4",
@@ -1002,11 +1002,11 @@
         "Turmas distintas": 45,
         "Disciplinas distintas": 36,
         "Estudantes com sugestões": 49,
-        "Matrículas previstas": 254,
+        "Matrículas previstas": 253,
         "Vagas informadas": 824,
         "Turmas sem professor": 0,
         "Turmas sem horário": 0,
-        "Turmas com demanda acima das vagas": 4
+        "Turmas com demanda acima das vagas": 1
       },
       "oferta_demanda": [
         {
@@ -1168,9 +1168,9 @@
           "Professor": "Deéfi",
           "Créditos": 4.0,
           "Vagas": 5,
-          "Previstos": 14,
+          "Previstos": 5,
           "Confirmados": 0,
-          "Ocupação (%)": 280.0,
+          "Ocupação (%)": 100.0,
           "Horários definidos": 4,
           "Sala definida": false
         },
@@ -1183,9 +1183,9 @@
           "Professor": "Deéfi",
           "Créditos": 4.0,
           "Vagas": 15,
-          "Previstos": 0,
+          "Previstos": 9,
           "Confirmados": 0,
-          "Ocupação (%)": 0.0,
+          "Ocupação (%)": 60.0,
           "Horários definidos": 4,
           "Sala definida": false
         },
@@ -1193,21 +1193,6 @@
           "Código": "11090033",
           "Disciplina": "Física Básica II",
           "Turma": "T1",
-          "Semestre": "3",
-          "PPC": "PPC-2025",
-          "Professor": "Deéfi",
-          "Créditos": 4.0,
-          "Vagas": 12,
-          "Previstos": 11,
-          "Confirmados": 0,
-          "Ocupação (%)": 91.7,
-          "Horários definidos": 4,
-          "Sala definida": false
-        },
-        {
-          "Código": "11090033",
-          "Disciplina": "Física Básica II",
-          "Turma": "T4",
           "Semestre": "3",
           "PPC": "PPC-2025",
           "Professor": "Deéfi",
@@ -1220,6 +1205,21 @@
           "Sala definida": false
         },
         {
+          "Código": "11090033",
+          "Disciplina": "Física Básica II",
+          "Turma": "T2",
+          "Semestre": "3",
+          "PPC": "PPC-2025",
+          "Professor": "Deéfi",
+          "Créditos": 4.0,
+          "Vagas": 12,
+          "Previstos": 10,
+          "Confirmados": 0,
+          "Ocupação (%)": 83.3,
+          "Horários definidos": 4,
+          "Sala definida": false
+        },
+        {
           "Código": "11090034",
           "Disciplina": "Física Básica III",
           "Turma": "T1",
@@ -1228,9 +1228,9 @@
           "Professor": "Deéfi",
           "Créditos": 4.0,
           "Vagas": 2,
-          "Previstos": 4,
+          "Previstos": 1,
           "Confirmados": 0,
-          "Ocupação (%)": 200.0,
+          "Ocupação (%)": 50.0,
           "Horários definidos": 4,
           "Sala definida": false
         },
@@ -1243,9 +1243,9 @@
           "Professor": "Deéfi",
           "Créditos": 4.0,
           "Vagas": 5,
-          "Previstos": 0,
+          "Previstos": 3,
           "Confirmados": 0,
-          "Ocupação (%)": 0.0,
+          "Ocupação (%)": 60.0,
           "Horários definidos": 4,
           "Sala definida": false
         },
@@ -1363,9 +1363,9 @@
           "Professor": "Deêmiê",
           "Créditos": 6.0,
           "Vagas": 15,
-          "Previstos": 16,
+          "Previstos": 13,
           "Confirmados": 0,
-          "Ocupação (%)": 106.7,
+          "Ocupação (%)": 86.7,
           "Horários definidos": 6,
           "Sala definida": false
         },
@@ -1378,9 +1378,9 @@
           "Professor": "Deêmiê",
           "Créditos": 6.0,
           "Vagas": 5,
-          "Previstos": 0,
+          "Previstos": 3,
           "Confirmados": 0,
-          "Ocupação (%)": 0.0,
+          "Ocupação (%)": 60.0,
           "Horários definidos": 6,
           "Sala definida": false
         },
@@ -1427,7 +1427,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 60.0,
           "Horários definidos": 4,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000328",
@@ -1442,7 +1442,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 6.7,
           "Horários definidos": 4,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000362",
@@ -1457,7 +1457,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 53.3,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000363",
@@ -1472,7 +1472,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 30.0,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000367",
@@ -1577,7 +1577,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 30.0,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000588",
@@ -1592,7 +1592,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 23.3,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000589",
@@ -1607,7 +1607,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 23.3,
           "Horários definidos": 2,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000590",
@@ -1622,7 +1622,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 50.0,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000591",
@@ -1739,8 +1739,8 @@
           "Turmas": 8,
           "Disciplinas": 5,
           "Créditos associados": 28.0,
-          "Matrículas previstas": 41,
-          "Estudantes distintos": 33
+          "Matrículas previstas": 40,
+          "Estudantes distintos": 32
         },
         {
           "Professor": "Deêmiê",
