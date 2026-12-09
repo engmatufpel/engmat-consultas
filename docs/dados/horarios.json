@@ -5,7 +5,7 @@
   "periodos": [
     {
       "periodo": "2027-1",
-      "publicado_em": "2026-12-08T14:09:43+00:00",
+      "publicado_em": "2026-12-09T19:47:10+00:00",
       "horarios": [
         {
           "semestre": "3",
@@ -44,12 +44,12 @@
           "horario 4": "624",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "345",
+          "sala 4": "345",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "5",
@@ -66,19 +66,19 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "5",
           "codigo": "22000376",
           "disciplina": "Ergonomia e Segurança do Trabalho",
           "turma": "T1",
-          "professor": "Hídrica",
+          "professor": "Viviane Terra",
           "departamento": "CDTec",
           "creditos": "2",
           "ppc": "PPC-2020",
@@ -88,12 +88,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "347",
+          "sala 2": "347",
+          "sala 3": "",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "7",
@@ -110,12 +110,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "347",
+          "sala 2": "347",
+          "sala 3": "347",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "7",
@@ -132,12 +132,12 @@
           "horario 4": "314",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "347",
+          "sala 2": "347",
+          "sala 3": "347",
+          "sala 4": "347",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "7",
@@ -154,12 +154,12 @@
           "horario 4": "424",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "345",
+          "sala 4": "345",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "7",
@@ -176,12 +176,12 @@
           "horario 4": "514",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "347",
+          "sala 2": "347",
+          "sala 3": "347",
+          "sala 4": "347",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "7",
@@ -198,12 +198,12 @@
           "horario 4": "524",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "345",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "7",
@@ -220,12 +220,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "347",
+          "sala 2": "347",
+          "sala 3": "",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "88",
@@ -236,18 +236,18 @@
           "departamento": "CDTec",
           "creditos": "3",
           "ppc": "PPC-2020",
-          "horario 1": "411",
-          "horario 2": "412",
-          "horario 3": "413",
+          "horario 1": "315",
+          "horario 2": "411",
+          "horario 3": "412",
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "254",
+          "sala 2": "254",
+          "sala 3": "254",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "88",
@@ -264,12 +264,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "345",
+          "sala 2": "345",
+          "sala 3": "",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "5",
@@ -792,12 +792,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "254",
+          "sala 2": "254",
+          "sala 3": "254",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "5",
@@ -814,12 +814,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "254",
+          "sala 2": "254",
+          "sala 3": "254",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "5",
@@ -836,12 +836,12 @@
           "horario 4": "314",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "254",
+          "sala 2": "254",
+          "sala 3": "254",
+          "sala 4": "254",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "1",
@@ -880,12 +880,12 @@
           "horario 4": "524",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "314",
+          "sala 2": "314",
+          "sala 3": "314",
+          "sala 4": "314",
+          "sala 5": "",
+          "sala 6": ""
         },
         {
           "semestre": "1",
@@ -1012,12 +1012,12 @@
           "horario 4": "",
           "horario 5": "",
           "horario 6": "",
-          "sala 1": "A definir",
-          "sala 2": "A definir",
-          "sala 3": "A definir",
-          "sala 4": "A definir",
-          "sala 5": "A definir",
-          "sala 6": "A definir"
+          "sala 1": "343",
+          "sala 2": "343",
+          "sala 3": "343",
+          "sala 4": "",
+          "sala 5": "",
+          "sala 6": ""
         }
       ],
       "indicadores": {
@@ -1030,11 +1030,11 @@
         "Turmas sem horário": 0,
         "Turmas com demanda acima das vagas": 1,
         "Versão encargos": 1,
-        "Professores definidos": 12,
+        "Professores definidos": 13,
         "Atribuições provisórias": 4,
         "Créditos docentes totais": 162.0,
-        "Créditos docentes definidos": 78.0,
-        "Créditos docentes provisórios": 84.0,
+        "Créditos docentes definidos": 80.0,
+        "Créditos docentes provisórios": 82.0,
         "Horários compartilhados": 4,
         "Avisos de encargos": 0,
         "Créditos docentes T": 132.0,
@@ -1072,7 +1072,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 160.0,
           "Horários definidos": 4,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000372",
@@ -1087,7 +1087,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 15.0,
           "Horários definidos": 2,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000376",
@@ -1095,14 +1095,14 @@
           "Turma": "T1",
           "Semestre": "5",
           "PPC": "PPC-2020",
-          "Professor": "Hídrica",
+          "Professor": "Viviane Terra",
           "Créditos": 2.0,
           "Vagas": 5,
           "Previstos": 4,
           "Confirmados": 0,
           "Ocupação (%)": 80.0,
           "Horários definidos": 2,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000382",
@@ -1117,7 +1117,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 10.0,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000383",
@@ -1132,7 +1132,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 15.0,
           "Horários definidos": 4,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000384",
@@ -1147,7 +1147,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 10.0,
           "Horários definidos": 4,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000385",
@@ -1162,7 +1162,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 10.0,
           "Horários definidos": 4,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000386",
@@ -1192,7 +1192,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 10.0,
           "Horários definidos": 2,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000399",
@@ -1207,7 +1207,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 0.0,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000401",
@@ -1222,7 +1222,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 0.0,
           "Horários definidos": 2,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "11090004",
@@ -1582,7 +1582,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 13.3,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000369",
@@ -1597,7 +1597,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 20.0,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000370",
@@ -1612,7 +1612,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 13.3,
           "Horários definidos": 4,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000506",
@@ -1642,7 +1642,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 75.0,
           "Horários definidos": 4,
-          "Sala definida": false
+          "Sala definida": true
         },
         {
           "Código": "22000587",
@@ -1732,7 +1732,7 @@
           "Confirmados": 0,
           "Ocupação (%)": 0.0,
           "Horários definidos": 3,
-          "Sala definida": false
+          "Sala definida": true
         }
       ],
       "resumo_professores": [
@@ -2440,19 +2440,19 @@
         },
         {
           "Professor": "Hídrica",
-          "Turmas": 3,
-          "Disciplinas": 3,
-          "Créditos associados": 10.0,
-          "Matrículas previstas": 20,
-          "Estudantes distintos": 18,
+          "Turmas": 2,
+          "Disciplinas": 2,
+          "Créditos associados": 8.0,
+          "Matrículas previstas": 16,
+          "Estudantes distintos": 16,
           "Tipo": "Atribuição provisória",
-          "T": 6.0,
+          "T": 4.0,
           "P": 4.0,
           "E": 0.0,
           "EAD": 0.0,
           "EXT": 0.0,
-          "Créditos docentes": 10.0,
-          "Vagas informadas": 40,
+          "Créditos docentes": 8.0,
+          "Vagas informadas": 35,
           "Detalhamento": [
             {
               "Professor": "Hídrica",
@@ -2467,20 +2467,6 @@
               "EAD": 0.0,
               "EXT": 0.0,
               "Créditos docentes": 4.0
-            },
-            {
-              "Professor": "Hídrica",
-              "Código": "22000376",
-              "Disciplina": "Ergonomia e Segurança do Trabalho",
-              "Turma": "T1",
-              "PPC": "PPC-2020",
-              "Créditos curriculares": 2.0,
-              "T": 2.0,
-              "P": 0.0,
-              "E": 0.0,
-              "EAD": 0.0,
-              "EXT": 0.0,
-              "Créditos docentes": 2.0
             },
             {
               "Professor": "Hídrica",
@@ -2672,6 +2658,38 @@
               "Disciplina": "Sociedade dos Materiais",
               "Turma": "T1",
               "PPC": "PPC-2025",
+              "Créditos curriculares": 2.0,
+              "T": 2.0,
+              "P": 0.0,
+              "E": 0.0,
+              "EAD": 0.0,
+              "EXT": 0.0,
+              "Créditos docentes": 2.0
+            }
+          ]
+        },
+        {
+          "Professor": "Viviane Terra",
+          "Turmas": 1,
+          "Disciplinas": 1,
+          "Créditos associados": 2.0,
+          "Matrículas previstas": 4,
+          "Estudantes distintos": 4,
+          "Tipo": "Docente",
+          "T": 2.0,
+          "P": 0.0,
+          "E": 0.0,
+          "EAD": 0.0,
+          "EXT": 0.0,
+          "Créditos docentes": 2.0,
+          "Vagas informadas": 5,
+          "Detalhamento": [
+            {
+              "Professor": "Viviane Terra",
+              "Código": "22000376",
+              "Disciplina": "Ergonomia e Segurança do Trabalho",
+              "Turma": "T1",
+              "PPC": "PPC-2020",
               "Créditos curriculares": 2.0,
               "T": 2.0,
               "P": 0.0,
